@@ -1,0 +1,8 @@
+{
+  "name": "HaninNet Billing System (backup 01)",
+  "description": "Sistem manajemen pelanggan ISP dan penagihan invoice otomatis HaninNet dengan generator tautan WhatsApp dan kontrol akses berbasis peran.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

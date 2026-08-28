@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: haninnet-billing-system
+    runtime: node
+    plan: free
+    buildCommand: npm install --no-audit --no-fund && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: SESSION_LIFETIME_HOURS
+        value: "24"
+      - key: DB_DRIVER
+        value: sqlite
+      - key: DB_PATH
+        value: ./data/haninnet.db
+      - key: APP_URL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
